@@ -2,7 +2,7 @@ import os
 import requests
 import json
 from dotenv import load_dotenv
-from search import web_search
+from .search import web_search
 
 load_dotenv()
 API_KEY = os.getenv("LLM_API_KEY")
