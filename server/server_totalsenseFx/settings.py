@@ -27,7 +27,6 @@ DEBUG = False
 
 ALLOWED_HOSTS = [
     "totalsense-fx.onrender.com",
-    "http://localhost:3000",
     "localhost",
     "127.0.0.1",
 ]
@@ -137,5 +136,6 @@ MAILERS = {
     },
 }
 CORS_ALLOWED_ORIGINS = [
-    "https://total-sense-fx-eta.vercel.app"
+    "https://total-sense-fx-eta.vercel.app",
+    "http://localhost:3000",
 ]
