@@ -27,7 +27,7 @@ DEBUG = False
 
 ALLOWED_HOSTS = [
     "totalsense-fx.onrender.com",
-    "http://localhost:3000"
+    "http://localhost:3000",
     "localhost",
     "127.0.0.1",
 ]
