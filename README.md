@@ -1,6 +1,4 @@
 <div align="center">
-  <img src="./logo.PNG" alt="TotalSense FX Logo" width="130" style="border-radius: 24px;" />
-
   # TotalSense FX
   
   <p><strong>AI-Powered Forex Analysis, Signals, and Market Trend Predictions</strong></p>
