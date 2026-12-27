@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./Logo.png" alt="TotalSense FX Logo" width="130" style="border-radius: 24px;" />
+  <img src="./logo.PNG" alt="TotalSense FX Logo" width="130" style="border-radius: 24px;" />
 
   # TotalSense FX
   
