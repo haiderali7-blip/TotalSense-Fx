@@ -1,9 +1,14 @@
-# 📈 TotalSense FX
+<div align="center">
+  <img src="./logo.png" alt="TotalSense FX Logo" width="130" style="border-radius: 24px;" />
 
-> **AI-Powered Forex Analysis, Signals, and Market Trend Predictions.**
+  # TotalSense FX
+  
+  <p><strong>AI-Powered Forex Analysis, Signals, and Market Trend Predictions</strong></p>
 
-🌐 **Live Application:** [https://total-sense-fx-eta.vercel.app/](https://total-sense-fx-eta.vercel.app/)
-
+  <a href="https://total-sense-fx-eta.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_App-Visit_Site-00D2FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live App" />
+  </a>
+</div>
 ---
 
 ## 🚀 About TotalSense FX
@@ -35,4 +40,6 @@ The underlying application source code and proprietary algorithms are proprietar
 
 ---
 
-© 2026 TotalSense FX. All rights reserved.
+<div align="center">
+  <sub>© 2026 TotalSense FX. All rights reserved.</sub>
+</div>
