@@ -1,6 +1,6 @@
 <div align="center">
-  # TotalSense FX
   
+  # TotalSense FX 
   <p><strong>AI-Powered Forex Analysis, Signals, and Market Trend Predictions</strong></p>
 
   <a href="https://total-sense-fx-eta.vercel.app/">
